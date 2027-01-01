@@ -21,10 +21,10 @@ export type ButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement> & {
   size?: ButtonSize;
 };
 
-export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(function Button(
+export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>((
   { className, variant = "default", size = "default", type = "button", ...props },
   ref
-) {
+) => {
   return (
     <button
       ref={ref}
@@ -39,3 +39,5 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(function 
     />
   );
 });
+
+Button.displayName = "Button";

@@ -1,5 +1,4 @@
 import { GUTTER_W, PX_PER_MIN, TOP_PAD } from "@components/constants";
-import * as React from "react";
 
 type SchedulerGutterProps = {
   dayMinutes: number;
