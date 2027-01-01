@@ -1,5 +1,11 @@
 # react-fast-scheduler
 
+## 4.3.0
+
+### Minor Changes
+
+- [#45](https://github.com/justoverclockl/react-fast-scheduler/pull/45) [`6876087`](https://github.com/justoverclockl/react-fast-scheduler/commit/68760879c58638142651429421659aebeae699ad) Thanks [@justoverclockl](https://github.com/justoverclockl)! - Update the development tooling (vitest 4, jsdom 31) and resolve all reported vulnerabilities in development dependencies. Remove unused React imports from the components. No API or behaviour changes.
+
 ## 4.2.1
 
 ### Patch Changes
