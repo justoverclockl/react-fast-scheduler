@@ -1,5 +1,3 @@
-import * as React from "react";
-
 import type { DefaultRenderResourceHeaderProps } from "./types";
 import type { BaseSchedulerResource, SchedulerId } from "@rfs-types/scheduler";
 

@@ -1,5 +1,3 @@
-import * as React from "react";
-
 import { MIN_EVENT_MIN, PX_PER_MIN, RESOURCE_MIN_W, STEP_MIN, TOP_PAD } from "../../constants";
 import { defaultRenderAppointment } from "../../defaultRenderAppointment";
 
